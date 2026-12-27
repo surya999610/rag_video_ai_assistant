@@ -33,3 +33,5 @@ python-dotenv               # loads MISTRAL_API_KEY from a .env file
 
 
 static-ffmpeg
+
+pydub
