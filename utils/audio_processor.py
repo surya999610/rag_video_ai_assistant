@@ -1,5 +1,11 @@
-import static_ffmpeg
-static_ffmpeg.add_paths()
+import shutil
+
+ffmpeg_path = shutil.which("ffmpeg")
+
+if ffmpeg_path is None:
+    raise RuntimeError("FFmpeg is not installed")
+
+print("FFmpeg found:", ffmpeg_path)
 import yt_dlp 
 import os
 from pydub import AudioSegment

@@ -30,3 +30,6 @@ fpdf2                       # PDF export (TXT export needs no package)
 
 # --- Config ---
 python-dotenv               # loads MISTRAL_API_KEY from a .env file
+
+
+static-ffmpeg
