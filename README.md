@@ -6,7 +6,6 @@ The application processes video or audio sources, extracts audio, generates tran
 
 Built using **Python, Streamlit, LangChain, Google Gemini, ChromaDB, Hugging Face, OpenAI Whisper, and Sarvam AI**.
 
-\<p align="center">   \<a href="[https://ragvideoaiassistant-fdmdtvcddjodm9twnwyrfw.streamlit.app/](https://ragvideoaiassistant-fdmdtvcddjodm9twnwyrfw.streamlit.app/)">     \<img src="[https://img.shields.io/badge/🚀\_Live_Demo-Streamlit-red?style=for-the-badge](https://img.shields.io/badge/🚀_Live_Demo-Streamlit-red?style=for-the-badge)" alt="Live Demo">   \</a>   \<a href="[https://github.com/surya999610/rag_video_ai_assistant](https://github.com/surya999610/rag_video_ai_assistant)">     \<img src="[https://img.shields.io/badge/GitHub-Repository-black?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Repository-black?style=for-the-badge\&logo=github)" alt="GitHub Repository">   \</a> \</p>
 
 ---
 
