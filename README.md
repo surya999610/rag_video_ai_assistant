@@ -637,4 +637,4 @@ Your feedback and suggestions are always welcome!
 
 **Built with Python, LangChain, Google Gemini, ChromaDB, Whisper, and Sarvam AI.**
 
-currently app not working, will fix it soon
+*currently app not working, will fix it soon*
