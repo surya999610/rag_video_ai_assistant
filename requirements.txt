@@ -1,0 +1,32 @@
+# AI Meeting Assistant
+# Use Python 3.11 or 3.12 in your virtual environment.
+# System tool (not installed by pip): ffmpeg must be on your PATH.
+
+# --- UI ---
+streamlit
+
+# --- Audio input ---
+yt-dlp                      # download audio from YouTube URLs
+static_ffmpeg               # ensures ffmpeg is available
+
+# --- Transcription and Hindi -> English (local Whisper) ---
+openai-whisper              # use task="translate" to turn Hindi speech into English
+torch                       # runs the Whisper model
+
+# --- LLM: LangChain LCEL + Mistral ---
+langchain
+langchain-core
+langchain-mistralai         # Mistral chat model
+langchain-text-splitters    # splits the transcript into chunks
+
+# --- RAG: ChromaDB + Hugging Face embeddings ---
+chromadb
+langchain-chroma
+langchain-huggingface
+sentence-transformers       # local embedding models
+
+# --- Export ---
+fpdf2                       # PDF export (TXT export needs no package)
+
+# --- Config ---
+python-dotenv               # loads MISTRAL_API_KEY from a .env file
