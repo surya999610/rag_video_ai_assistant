@@ -17,7 +17,7 @@ os.makedirs(DOWNLOAD_DIR, exist_ok=True)
 def download_youtube_audio(url: str) -> str:
     output_path = os.path.join(DOWNLOAD_DIR, "%(title)s.%(ext)s")
     ydl_opts = {
-        "format": "bestaudio/best/ba/b",
+        "format": "bestaudio/best",
         "outtmpl": output_path,
         "postprocessors": [
             {
@@ -26,11 +26,6 @@ def download_youtube_audio(url: str) -> str:
                 "preferredquality": "192",
             }
         ],
-        "extractor_args": {
-            "youtube": {
-                "player_client": ["default", "-tv", "web_safari", "web_embedded"],
-            }
-        },
         "force_ipv4": True,
         "cachedir": False,
         "quiet": True,
