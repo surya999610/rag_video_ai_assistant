@@ -24,3 +24,4 @@ torch
 requests
 python-dotenv
 fpdf2
+audioop-lts
