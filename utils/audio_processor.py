@@ -28,7 +28,7 @@ def download_youtube_audio(url: str) -> str:
         ],
         "extractor_args": {
             "youtube": {
-                "player_client": ["android", "tv", "web"],
+                "player_client": ["default", "-tv", "web_safari", "web_embedded"],
             }
         },
         "force_ipv4": True,
