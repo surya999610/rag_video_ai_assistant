@@ -15,7 +15,7 @@ langchain-huggingface
 sentence-transformers
 
 # Audio and Video Processing
-yt-dlp
+yt-dlp>=2026.12.12
 pydub
 openai-whisper
 torch
