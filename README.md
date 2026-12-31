@@ -592,23 +592,6 @@ Local file paths refer to files accessible to the machine running the applicatio
 
 The application uses ChromaDB with a local persistence directory. Persistent storage on cloud hosting depends on the deployment platform's filesystem behavior.
 
----
-
-## 🔮 Future Enhancements
-
-Planned improvements for the project include:
-
-- [ ] Support for direct browser-based video and audio uploads.
-- [ ] Improved handling of restricted YouTube videos.
-- [ ] Speaker identification and diarization.
-- [ ] Timestamp-based transcript navigation.
-- [ ] Search within full transcripts.
-- [ ] Downloadable meeting summaries and reports in PDF format.
-- [ ] Exportable action items and meeting notes.
-- [ ] Improved conversation memory and multi-turn chat.
-- [ ] Support for additional languages.
-- [ ] Persistent vector storage across application sessions.
-- [ ] Enhanced error handling and processing optimization.
 
 ---
 
@@ -637,4 +620,7 @@ Your feedback and suggestions are always welcome!
 
 **Built with Python, LangChain, Google Gemini, ChromaDB, Whisper, and Sarvam AI.**
 
-*currently app not working, will fix it soon*
+## ⚠️ Important Note: YouTube URLs vs. File Uploads
+
+* **On Streamlit Community Cloud (Live App):** Please use the **Upload Audio/Video** option (`.mp3`, `.wav`, `.m4a`, `.mp4`). Direct YouTube URL downloads fail with `HTTP Error 403: Forbidden` on cloud deployments because YouTube blocks media requests originating from shared datacenter IP addresses.
+* **Locally (Your Computer):** Both **YouTube URLs** and **file uploads** work as expected when you run the app locally (`streamlit run app.py`), since residential and mobile IP addresses are generally not blocked by YouTube.
